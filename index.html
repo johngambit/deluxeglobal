@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@yourhandle</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #262b36;
+      --accent: #ffffff;
+      --accent-text: #0f1115;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    main {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin-top: 8px;
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    a.btn {
+      display: block;
+      padding: 15px 18px;
+      border-radius: 12px;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+    }
+
+    a.btn:hover {
+      border-color: var(--muted);
+      transform: translateY(-1px);
+    }
+
+    a.btn.primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>@yourhandle</h1>
+    <p>Short one-line intro goes here.</p>
+
+    <nav class="links" aria-label="Links">
+      <a class="btn primary" href="https://www.tiktok.com/@yourhandle" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a class="btn" href="https://www.instagram.com/yourhandle/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="btn" href="https://example.com" target="_blank" rel="noopener noreferrer">Third Link</a>
+    </nav>
+  </main>
+</body>
+</html>
